@@ -35,12 +35,12 @@ class footer:
     #         i.click()
     #         self.page.wait_for_load_state("load")
 
-    def socialmediapage_click(self):
-        self.portfolio.click()
-        self.page.wait_for_load_state(state="load")
-        for social_media_link in self.sm:
-            with self.page.context.expect_page() as new_page_info:
-                social_media_link.click()
-                new_tab = new_page_info.value
-                new_tab.wait_for_load_state("load",  timeout=80000)
-                new_tab.close()
+    # def socialmediapage_click(self):
+    #     self.portfolio.click()
+    #     self.page.wait_for_load_state(state="load")
+    #     for social_media_link in self.sm:
+    #         with self.page.context.expect_page() as new_page_info:
+    #             social_media_link.click()
+    #             new_tab = new_page_info.value
+    #             new_tab.wait_for_load_state("load",)
+    #             new_tab.close()

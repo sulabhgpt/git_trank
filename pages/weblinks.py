@@ -111,6 +111,6 @@ class weblinks:
             with self.page.context.expect_page() as new_page_info:
                 i.click()
                 new_tab = new_page_info.value
-                new_tab.wait_for_load_state("load")
-                new_tab.wait_for_timeout(2000)
+                new_tab.wait_for_load_state("load", timeout=80000)
+                # new_tab.wait_for_timeout(2000)
                 new_tab.close()
